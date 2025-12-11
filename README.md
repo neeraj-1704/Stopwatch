@@ -1,20 +1,54 @@
-<<<<<<< HEAD
-# React + Vite
+# Stopwatch & Clock Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Stopwatch and Clock** built with **React.js** and styled with **Tailwind CSS**.  
+This project demonstrates the use of **React Hooks** (`useState`, `useRef`, `useEffect`) and **basic state management** to build a functional timer application.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Features
 
-## React Compiler
+### Stopwatch
+- **Start / Resume**: Start the timer or resume after stopping.
+- **Stop**: Pause the timer.
+- **Lap**: Record lap times without stopping the timer.
+- **Reset**: Reset the timer and clear all laps.
+- **Safe interval handling**: Prevents multiple intervals and abnormal behavior.
+- **Styled with Tailwind**: Modern, responsive UI.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Clock (Digital Clock)
+- Displays the **current time** in HH:MM:SS format.
+- Uses `useEffect` and `useRef` to update every second without unnecessary re-renders.
+- **Monospace font** for a digital look.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Stopwatch
->>>>>>> fe28b702988ccce1b979e1b111cf493f4c0361cf
+## 💻 Technologies Used
+
+- **React.js** (Functional Components & Hooks)
+- **Tailwind CSS** (Styling)
+- **JavaScript** (ES6+)
+- **Git & GitHub** (Version control)
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/neeraj-1704/Stopwatch.git
+cd Stopwatch
+cd Stopwatch
+Install dependencies:
+
+bash
+Copy code
+npm install
+Start the development server:
+
+bash
+Copy code
+npm start
+
+
+<img width="767" height="715" alt="image" src="https://github.com/user-attachments/assets/09f2a9ec-195a-4260-bc60-bef342f94c2c" />
